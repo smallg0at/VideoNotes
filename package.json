@@ -51,7 +51,7 @@
     "@babel/cli": "^7.29.7",
     "@babel/core": "^7.29.7",
     "@babel/preset-env": "^7.29.7",
-    "nw-builder": "^4.24.0"
+    "nw-builder": "^4.27.0"
   },
   "dependencies": {
     "babel-plugin-loop-optimizer": "^1.4.1",
